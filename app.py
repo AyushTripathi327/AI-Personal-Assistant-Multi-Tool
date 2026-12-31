@@ -205,11 +205,11 @@ if "agent_messages" not in st.session_state:
 
 st.sidebar.title("Settings")
 
-if st.sidebar.button("Clear Chat"):
+if st.sidebar.button("New Chat"):
     st.session_state.chat_history = []
     st.session_state.agent_messages = []
     st.rerun()
-
+    
 st.sidebar.markdown("---")
 st.sidebar.write("**Available Tools**")
 st.sidebar.write("💻 Code Assistant")
